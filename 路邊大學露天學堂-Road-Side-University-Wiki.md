@@ -9,3 +9,6 @@ Welcome to the - wiki!
 路邊大學 Road Side University
 https://Github.com/RoadSideUniversity
 https://www.clubhouse.com/c/join/HPN9ZbOS
+
+福荫承泽， 露天學堂在树下
+![Tembusu-Tree](https://github.com/RoadSideUniversity/-/assets/135027355/63abe4b5-3037-4d90-8cee-95b105266a72)
